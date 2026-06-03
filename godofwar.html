@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>God of War</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>GameSite</h1>
+        <nav>
+            <a href="games.html">Ойындар</a>
+        </nav>
+    </header>
+
+    <section>
+        <h2>God of War</h2>
+
+        <div class="gallery">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXBxkhNFRNy7c0KbPlET_csQZciZ68ntDTBg&s" onclick="openImage(this.src)" alt="God of War">
+            <img src="https://media.wired.com/photos/5adf78d1c6901c5ee084059a/3:2/w_2560%2Cc_limit/GameofWar.jpg" onclick="openImage(this.src)" alt="God of War">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmlfn0S4-SusZ_CFW6MhQlldFAbOjGSno-XA&s" onclick="openImage(this.src)" alt="God of War">
+        </div>
+
+        <div id="modal" onclick="closeImage()">
+            <img id="modalImg">
+        </div>
+
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="saveGame('God of War')">Сақтау</button>
+
+        <p>Кратос пен Атреус мифологиялық әлемде құдайлармен шайқасады.</p>
+        
+        <p>
+            <strong>Жанр:</strong> Экшн / Приключение / Мифология / Hack and Slash<br>
+            <strong>Сюжет:</strong> Грек құдайларынан кек алған Кратос Скандинавия жеріне көшіп, ұлы Атрейспен бірге өмір сүреді. Әйелі қайтыс болған соң, олар ең биік шыңға күлін шашу үшін сапарға шығады. Бірақ скандинавия құдайлары оларға кедергі жасайды.<br>
+            <strong>Платформа:</strong> PC, PS4, PS5<br>
+            <strong>Геймплей ерекшеліктері:</strong><br>
+            - Левиафан балтасы және қалқан<br>
+            - Атрейспен бірлескен шабуылдар<br>
+            - Руналар мен жабдықтар жүйесі<br>
+            - Эпикалық босс шайқастары<br>
+            - Жұмбақтар мен құпиялар<br>
+            <strong>Графика:</strong> Бір үздіксіз кадр, керемет детализация
+        </p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

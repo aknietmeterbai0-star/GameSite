@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<title>CS:GO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>GameSite</h1>
+    <nav>
+        <a href="games.html">Ойындар</a>
+    </nav>
+</header>
+<section>
+<h2>CS:GO</h2>
+
+<div class="gallery">
+<img src="https://s.yimg.com/ny/api/res/1.2/rLgz_aJiLNrOvqZ3HOaieA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD02OTk-/https://s.yimg.com/os/creatr-uploaded-images/2023-09/47343f60-5d74-11ee-b345-10daab406693" onclick="openImage(this.src)">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoBq6i1YMeWNW4fmodcWaEf9rq-6dG7KCyrA&s" onclick="openImage(this.src)">
+<img src="https://www.theloadout.com/wp-content/sites/theloadout/2023/04/csgo-rank-distribution.jpeg" onclick="openImage(this.src)">
+</div>
+
+<div id="modal" onclick="closeImage()">
+<img id="modalImg">
+</div>
+
+<div class="rating">⭐⭐⭐⭐</div>
+
+<button onclick="saveGame('CS2')"> Сақтау</button>
+
+<p>Командалық шутер. Тактика және реакция маңызды.</p>
+<p>
+Жанр: Шутер / Тактикалық / Командалық
+Сюжет:
+Командалық ойын: террористтер vs контр-террористтер. Мақсат: бомбаны орнату/жою, тұтқындарды құтқару.
+Платформа: PC
+Геймплей ерекшеліктері:
+Тактика мен жылдам реакция
+Карталар мен қару-жарақ әртүрлі
+Командалық ынтымақтастық
+Графика: Жаңартылған Source Engine, нақты текстуралар
+</p>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

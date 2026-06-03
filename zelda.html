@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<title>Zelda: Tears of the Kingdom</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>GameSite</h1>
+    <nav>
+        <a href="games.html">Ойындар</a>
+    </nav>
+</header>
+
+<section>
+
+<h2>Zelda: Tears of the Kingdom</h2>
+<div class="gallery">
+<img src="https://media.wired.com/photos/645d15509a01d944fee35de1/master/pass/Zelda-Tears-Of-The-Kingdom-Culture-TotK_3rd_54.jpg" onclick="openImage(this.src)">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh5Gfpj_Tu23erq3iN6eHhHT7h7S7FbinUiw&s" onclick="openImage(this.src)">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy5XjG0sjmEdlZZIMoer2T_QvmZtcHkFzLtw&s" onclick="openImage(this.src)">
+</div>
+
+<div id="modal" onclick="closeImage()">
+<img id="modalImg">
+</div>
+
+<div class="rating">⭐⭐⭐⭐⭐</div>
+
+<button onclick="saveGame('Zelda')">Сақтау</button>
+<p>Легендарлық Zelda әлемінде жаңа приключениялар, жұмбақтар және шайқастар.</p>
+    <p>
+        Жанр: Экшн / RPG / Adventure<br>
+        Сюжет: Легендарлық Хайрул әлемінде жаңа приключениялар, жұмбақтарды шешу және шайқастар.<br>
+        Платформа: Nintendo / PC<br>
+        Геймплей ерекшеліктері:<br>
+        - Ашық әлемді зерттеу<br>
+        - Жаңа тапсырмалар мен құпиялар<br>
+        - Шайқастар мен стратегия
+    </p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

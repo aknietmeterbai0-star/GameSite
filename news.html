@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Жаңалықтар</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>GameSite</h1>
+    <nav>
+        <a href="index.html">Басты</a>
+        <a href="games.html">Ойындар</a>
+        <a href="news.html" class="active">Жаңалықтар</a>
+        <a href="contact.html">Байланыс</a>
+        <a href="admin.html">Админ</a>
+    </nav>
+</header>
+
+<section>
+    <h2>Жаңалықтар </h2>
+
+
+        <div class="search-box">
+  <input type="text" id="newsSearchInput" placeholder="Жаңалық іздеу...">
+
+  <button id="newsSearchBtn">Іздеу</button>
+</div>
+
+<div class="news-list">
+
+  <div class="news-card">
+    <h3>GTA VI шыққалы жатыр</h3>
+    <p>Rockstar жаңа GTA ойынын 2026 жылы шығаруды жоспарлап отыр.</p>
+  </div>
+  <div class="news-card">
+    <h3>CS2 жаңартуы</h3>
+    <p>Counter-Strike 2 жаңа графика және жаңа карталар қосты.</p>
+  </div>
+  <div class="news-card">
+    <h3>Fortnite маусымы жаңартылды</h3>
+    <p>Epic Games Fortnite ойынының жаңа маусымында жаңа кейіпкерлер мен ареналар пайда болды.</p>
+  </div>
+
+</div>
+
+<script>
+
+  document.getElementById("newsSearchBtn").addEventListener("click", function() {
+      let filter = document.getElementById("newsSearchInput").value.toLowerCase();
+      let newsCards = document.querySelectorAll(".news-card");
+
+      newsCards.forEach(card => {
+          let title = card.querySelector("h3").textContent.toLowerCase();
+          let text = card.querySelector("p") ? card.querySelector("p").textContent.toLowerCase() : "";
+          if (title.includes(filter) || text.includes(filter)) {
+              card.style.display = "block";
+          } else {
+              card.style.display = "none";
+          }
+      });
+  });
+</script>
+    </div>
+
+    <div class="news-list">
+ <div class="news-card">
+            <h3>CS2 жаңартуы</h3>
+            <p>Counter-Strike 2 жаңа графика және жаңа карталар қосты.</p>
+        </div>
+
+        <div class="news-card">
+            <h3>Minecraft жаңалығы</h3>
+            <p>Жаңа биомдар мен мобтар ойынға қосылды.</p>
+        </div>
+
+        <div class="news-card">
+            <h3>Forza Horizon 5 жаңа трасса</h3>
+            <p>Forza Horizon 5 ойынына жаңа жарыс трассалары қосылды, соның ішінде Мексиканың ерекше карталары.</p>
+        </div>
+
+        <div class="news-card">
+            <h3>Red Dead Redemption 2 сюжет DLC</h3>
+            <p>RDR2 ойынына қосымша сюжеттік миссиялар және жаңа кейіпкерлер қосылды.</p>
+        </div>
+
+        <div class="news-card">
+            <h3>Cyberpunk 2077 жаңартуы</h3>
+            <p>CD Projekt RED жаңа патч шығарды: графика жақсарды, багтар түзетілді.</p>
+        </div>
+
+        <div class="news-card">
+            <h3>Fortnite маусымы жаңартылды</h3>
+            <p>Epic Games Fortnite ойынының жаңа маусымында жаңа кейіпкерлер мен ареналар пайда болды.</p>
+        </div>
+
+        <div class="news-card">
+            <h3>Valorant жаңа агент</h3>
+            <p>Riot Games Valorant-қа жаңа тактикалық агент қосты, оның ерекше қабілеттері бар.</p>
+        </div>
+
+        <div class="news-card">
+            <h3>League of Legends чемпиондық жаңалық</h3>
+            <p>LoL-ге жаңа чемпион қосылды және кейбір ескі чемпиондар теңгерімделді.</p>
+        </div>
+
+        <div class="news-card">
+            <h3>Among Us жаңа карта</h3>
+            <p>Among Us ойынына жаңа карта қосылды, қастандық пен командалық стратегия кеңейді.</p>
+        </div>
+
+        <div class="news-card">
+            <h3>FIFA 26 жаңа маусым</h3>
+            <p>EA Sports FIFA 26 ойынына жаңа командалар, стадиондар және графикалық жақсартулар енгізді.</p>
+        </div>
+
+        <div class="news-card">
+            <h3>Battlefield 2042 жаңартуы</h3>
+            <p>DICE Battlefield 2042-ге жаңа қарулар мен карталар қосып, багтарды түзеткен.</p>
+        </div>
+
+        <div class="news-card">
+            <h3>Call of Duty жаңа миссия</h3>
+            <p>Call of Duty ойынына жаңа миссиялар мен эксклюзивті қарулар пайда болды.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>2026 GameSite</p>
+</footer>
+
+</body>
+</html>

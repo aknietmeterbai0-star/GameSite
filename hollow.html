@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<title>Hollow Knight</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>GameSite</h1>
+    <nav>
+        <a href="games.html">Ойындар</a>
+    </nav>
+</header>
+
+<section>
+
+<h2>Hollow Knight</h2>
+<div class="gallery">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcgG0cjbK2m_OqrYfz5BST2UM4eCfUuD4pOg&s" onclick="openImage(this.src)">
+<img src="https://images.squarespace-cdn.com/content/v1/606d159a953867291018f801/1617763599729-KB821M5EQA818FABUXO3/lake_of_unn.jpg" onclick="openImage(this.src)">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQudEB29EwDUr71Tph7XTYiXCDnN-4SxGhKNA&s" onclick="openImage(this.src)">
+</div>
+
+<div id="modal" onclick="closeImage()">
+<img id="modalImg">
+</div>
+
+<div class="rating">⭐⭐⭐⭐⭐</div>
+
+<button onclick="saveGame('Hollow')">Сақтау</button>
+ <p>Қараңғы және керемет әлемде платформер-шабуылдау ойыны. Құпиялар мен бос орындарды ашу.</p>
+    <p>
+        Жанр: Платформер / Экшн / Metroidvania<br>
+        Сюжет: Hallownest әлемін зерттеп, құпиялар мен жаулармен күресу.<br>
+        Платформа: PC / Консоль<br>
+        Геймплей ерекшеліктері:<br>
+        - Платформер элементтері<br>
+        - Босс шайқастары<br>
+        - Жаңа қабілеттерді ашу
+    </p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

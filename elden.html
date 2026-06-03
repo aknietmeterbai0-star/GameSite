@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<title>Elden Ring</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>GameSite</h1>
+    <nav>
+        <a href="games.html">Ойындар</a>
+    </nav>
+</header>
+
+<section>
+
+<h2>Elden Ring</h2>
+<div class="gallery">
+<img src="https://cdn.mos.cms.futurecdn.net/x8fMCApSTNBCL6RUnA9ZwP.jpg" onclick="openImage(this.src)">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0OVkMti1ZyRCip0nAIrJjjD1E5-_hxu5WSg&s" onclick="openImage(this.src)">
+<img src="https://thegemsbok.com/wp-content/uploads/2022/04/Elden-Ring-screenshot-with-draconic-tree-sentinel.png" onclick="openImage(this.src)">
+</div>
+
+<div id="modal" onclick="closeImage()">
+<img id="modalImg">
+</div>
+
+<div class="rating">⭐⭐⭐⭐⭐</div>
+
+<button onclick="saveGame('Elden')">Сақтау</button>
+<p>Ашық әлем RPG. Дүниені зерттеу, босс шайқастары, эпикалық сюжет.</p>
+    <p>
+        Жанр: RPG / Экшн / Open World<br>
+        Сюжет: Ашық әлемде саяхат жасап, босс шайқастарын өткізу, эпикалық оқиғаларды ашу.<br>
+        Платформа: PC / Консоль<br>
+        Геймплей ерекшеліктері:<br>
+        - Ашық әлемді зерттеу<br>
+        - Эпикалық босс шайқастары<br>
+        - Құпиялар мен заттарды табу
+    </p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

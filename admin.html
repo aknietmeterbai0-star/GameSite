@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Админ панель - GameSite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>GameSite</h1>
+    <nav>
+        <a href="index.html">Басты</a>
+        <a href="games.html">Ойындар</a>
+        <a href="news.html">Жаңалықтар</a>
+        <a href="contact.html">Байланыс</a>
+        <a href="profile.html">Профиль</a>
+        <a href="admin.html" class="active">Админ</a>
+    </nav>
+</header>
+
+<section>
+    <h2>🛠️ Админ панель</h2>
+    
+    <div id="accessDenied" class="form-container">
+        <div class="form-card">
+            <p style="color: #ef4444; font-size: 1.2rem;">⚠️ Бұл бетке тек админ кіре алады!</p>
+            <a href="login.html" class="btn-primary" style="display: block; text-align: center; text-decoration: none;">Кіру</a>
+        </div>
+    </div>
+    
+    <div id="adminPanel" style="display: none;">
+        <div class="info-card" style="margin-bottom: 20px;">
+            <p><strong>Админ:</strong> <span id="adminName"></span> | <strong>Email:</strong> <span id="adminEmail"></span></p>
+            <button onclick="logoutUser()" class="btn-danger" style="margin-top: 10px;">🚪 Шығу</button>
+        </div>
+        
+        <div class="admin-tabs">
+            <button class="tab-btn active" onclick="showTab('users')">👥 Пайдаланушылар</button>
+            <button class="tab-btn" onclick="showTab('contacts')">📧 Хабарламалар</button>
+        </div>
+        
+        <div id="usersTab" class="tab-content">
+            <h3>📋 Барлық пайдаланушылар</h3>
+            <div class="table-container">
+                <table class="users-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Толық аты-жөні</th>
+                            <th>Email</th>
+                            <th>Тіркелген күні</th>
+                            <th>Рөлі</th>
+                            <th>Әрекет</th>
+                        </tr>
+                    </thead>
+                    <tbody id="usersTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+        
+        <div id="contactsTab" class="tab-content" style="display: none;">
+            <h3>📧 Пайдаланушы хабарламалары</h3>
+            <div id="contactMessagesList"></div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 GameSite</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

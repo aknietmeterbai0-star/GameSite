@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Байланыс</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>GameSite</h1>
+    <nav>
+        <a href="index.html">Басты</a>
+        <a href="games.html">Ойындар</a>
+        <a href="news.html">Жаңалықтар</a>
+        <a href="contact.html" class="active">Байланыс</a>
+        <a href="profile.html">Профиль</a>
+        <a href="admin.html">Админ</a>
+    </nav>
+</header>
+
+<section>
+    <h2> Байланыс</h2>
+    
+    <div class="form-container">
+        <div class="form-card">
+            <p style="margin-bottom: 20px;">Сұрақтарыңыз болса, бізге жазыңыз </p>
+            
+            <input type="text" id="contactName" class="form-control" placeholder="Атыңыз">
+            <input type="email" id="contactEmail" class="form-control" placeholder="Email">
+            <textarea id="contactMessage" class="form-control" placeholder="Хабарлама жазыңыз..." rows="5"></textarea>
+            
+            <button onclick="sendContactMessage()" class="btn-primary">Жіберу</button>
+        </div>
+</section>
+
+<footer>
+    <p>© 2026 GameSite</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

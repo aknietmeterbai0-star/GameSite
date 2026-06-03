@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>The Witcher 3: Wild Hunt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>GameSite</h1>
+        <nav>
+            <a href="games.html">Ойындар</a>
+        </nav>
+    </header>
+
+    <section>
+        <h2>The Witcher 3: Wild Hunt</h2>
+
+        <div class="gallery">
+            <img src="https://i.guim.co.uk/img/static/sys-images/Guardian/Pix/pictures/2015/5/13/1431520130189/8bfad8ae-5a24-4617-988e-ccafee83324f-1020x612.jpeg?width=700&quality=85&auto=format&fit=max&s=8a7d3e78ea1329d9442f2b175bc7eb14" onclick="openImage(this.src)" alt="The Witcher 3">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs9TvGHa3GruDlN9zH8U4R1LbBCaKQgnyq7A&s" onclick="openImage(this.src)" alt="The Witcher 3">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC_KctUdFqE3YJIgS70m3LyUjOTp6KFjy9Sg&s" onclick="openImage(this.src)" alt="The Witcher 3">
+        </div>
+
+        <div id="modal" onclick="closeImage()">
+            <img id="modalImg">
+        </div>
+
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="saveGame('The Witcher 3')"> Сақтау</button>
+
+        <p>Монстрлармен күрес, сиқыр және үлкен ашық RPG әлем.</p>
+        
+        <p>
+            <strong>Жанр:</strong> RPG / Экшн / Фэнтези / Open World<br>
+            <strong>Сюжет:</strong> Геральт из Ривии - ведьмак, мутант және монстр аңшысы. Ол өзінің асырап алған қызы Цириді Жабайы Аңшылықтан (Wild Hunt) қорғау үшін қауіпті саяхатқа шығады.<br>
+            <strong>Платформа:</strong> PC, PS4, PS5, Xbox One, Xbox Series X/S, Nintendo Switch<br>
+            <strong>Геймплей ерекшеліктері:</strong><br>
+            - Қылышпен және сиқырмен шайқас<br>
+            - Икемді даму жүйесі<br>
+            - Монстрларды зерттеу және дайындық<br>
+            - Терең сюжеттік таңдаулар<br>
+            - Гвинт карта ойыны<br>
+            <strong>Графика:</strong> Әдемі табиғат көріністері, динамикалық ауа райы
+        </p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

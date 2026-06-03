@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Ойындар</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>GameSite</h1>
+    <nav>
+        <a href="index.html">Басты</a>
+        <a href="games.html" class="active">Ойындар</a>
+        <a href="news.html">Жаңалықтар</a>
+        <a href="contact.html">Байланыс</a>
+        <a href="profile.html">Профиль</a>
+        <a href="admin.html">Админ</a>
+    </nav>
+</header>
+
+<section>
+    <h2> Ойындар</h2>
+
+    <div class="search-box">
+        <input type="text" id="gamesSearchInput" placeholder="Ойын атауын жазыңыз...">
+        <button id="gamesSearchBtn">Іздеу</button>
+    </div>
+
+    <p style="text-align: center; margin-bottom: 30px;">
+        Бұл бөлімде қазіргі таңда ең танымал және қызықты ойындар ұсынылған.
+        Әр ойынның өзіндік ерекшелігі, графикасы және геймплейі бар.
+    </p>
+
+    <div class="games">
+        <div class="card" data-game="gta v">
+            <img src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a5/Grand_Theft_Auto_V.png/250px-Grand_Theft_Auto_V.png" alt="GTA V">
+            <p><b>GTA V</b></p>
+            <a href="gta.html">Бастау</a>
+            <p>Ашық әлемдегі экшн ойыны. Қалада еркін жүріп, түрлі миссияларды орындауға болады.</p>
+        </div>
+
+        <div class="card" data-game="cs go">
+            <img src="https://coremission.net/wp-content/uploads/2021/04/counter-strike-global-offensive-264x352.jpg" alt="CS:GO">
+            <p><b>CS:GO</b></p>
+            <a href="cs.html">Бастау</a>
+            <p>Командалық шутер ойыны. Тактика мен жылдам реакция маңызды.</p>
+        </div>
+
+        <div class="card" data-game="minecraft">
+            <img src="https://upload.wikimedia.org/wikipedia/en/b/b6/Minecraft_2024_cover_art.png" alt="Minecraft">
+            <p><b>Minecraft</b></p>
+            <a href="minecraft.html">Бастау</a>
+            <p>Шексіз әлемде құрылыс жасап, тіршілік етуге арналған ойын.</p>
+        </div>
+
+        <div class="card" data-game="forza horizon 5">
+            <img src="https://store-images.s-microsoft.com/image/apps.7859.14506879174941978.138d3eab-0b06-443b-a252-c99592521394.33a348aa-892d-49b8-9ef2-6ff06c22cf96" alt="Forza Horizon 5">
+            <p><b>Forza Horizon 5</b></p>
+            <a href="for.html">Бастау</a>
+            <p>Бұл ойында сен үлкен картада (Мексика) еркін жүріп, түрлі жарыстарға қатысасың.</p>
+        </div>
+
+        <div class="card" data-game="red dead redemption 2">
+            <img src="https://woodmart.xtemos.com/games/wp-content/uploads/sites/14/2023/06/w-vgs-adventure-red-dead-redemption-2.jpg" alt="Red Dead Redemption 2">
+            <p><b>Red Dead Redemption 2</b></p>
+            <a href="red.html">Бастау</a>
+            <p>Ойын жабайы батыс (ковбойлар заманы) туралы. Сен Артур Морган деген кейіпкер болып ойнайсың — ол банда мүшесі.</p>
+        </div>
+
+        <div class="card" data-game="valorant">
+            <img src="https://man-made.ru/uploads/builder/32.webp" alt="Valorant">
+            <p><b>Valorant</b></p>
+            <a href="valorant.html">Бастау</a>
+            <p>Тактикалық шутер. Командалық стратегия және әр агенттің ерекше қабілеттері бар.</p>
+        </div>
+
+        <div class="card" data-game="fifa 26">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLjAWdj_mEEtmogwUf66xsPiqxjQFsjAKPkg&s" alt="FIFA 26">
+            <p><b>FIFA 26</b></p>
+            <a href="fifa.html">Бастау</a>
+            <p>Жаңа маусым, командалар және стадиондар қосылды.</p>
+        </div>
+
+        <div class="card" data-game="call of duty modern warfare ii">
+            <img src="https://upload.wikimedia.org/wikipedia/id/5/52/Call_of_Duty_Modern_Warfare_2_%282009%29_cover.png" alt="Call of Duty MWII">
+            <p><b>Call of Duty: Modern Warfare II</b></p>
+            <a href="cod.html">Бастау</a>
+            <p>Жаңа қарулар мен картада көп ойыншы режимінде күрес.</p>
+        </div>
+
+        <div class="card" data-game="assassin's creed valhalla">
+            <img src="https://cdn.europosters.eu/image/1300/97796.jpg" alt="Assassin's Creed Valhalla">
+            <p><b>Assassin's Creed Valhalla</b></p>
+            <a href="acvalhalla.html">Бастау</a>
+            <p>Викингтердің өмірі. Ашық әлемде экспедициялар, шайқастар және миссиялар.</p>
+        </div>
+
+        <div class="card" data-game="batman arkham knight">
+            <img src="https://upload.wikimedia.org/wikipedia/ru/4/4f/Arkham_Asylum.jpg" alt="Batman Arkham Knight">
+            <p><b>Batman Arkham Knight</b></p>
+            <a href="batman.html">Бастау</a>
+            <p>Готэм қаласын қорғап, Батман ретінде жаулармен күрес. Құпия миссиялар мен көлік жүргізу.</p>
+        </div>
+
+        <div class="card" data-game="hollow knight">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTihd0C8ZBZ0VIxtvOEzcpQRuLvFZsVIUAuyg&s" alt="Hollow Knight">
+            <p><b>Hollow Knight</b></p>
+            <a href="hollow.html">Бастау</a>
+            <p>Қараңғы және керемет әлемде платформер-шабуылдау ойыны. Құпиялар мен бос орындарды ашу.</p>
+        </div>
+
+        <div class="card" data-game="zelda tears of the kingdom">
+            <img src="https://upload.wikimedia.org/wikipedia/en/f/fb/The_Legend_of_Zelda_Tears_of_the_Kingdom_cover.jpg" alt="Zelda: Tears of the Kingdom">
+            <p><b>Zelda: Tears of the Kingdom</b></p>
+            <a href="zelda.html">Бастау</a>
+            <p>Легендарлық Zelda әлемінде жаңа приключениялар, жұмбақтар және шайқастар.</p>
+        </div>
+
+        <div class="card" data-game="elden ring">
+            <img src="https://upload.wikimedia.org/wikipedia/ru/thumb/7/7c/Elden_Ring_-_cover.jpg/330px-Elden_Ring_-_cover.jpg" alt="Elden Ring">
+            <p><b>Elden Ring</b></p>
+            <a href="elden.html">Бастау</a>
+            <p>Ашық әлем RPG. Дүниені зерттеу, босс шайқастары, эпикалық сюжет.</p>
+        </div>
+
+        <div class="card" data-game="starfield">
+            <img src="https://upload.wikimedia.org/wikipedia/ru/thumb/9/97/Starfield_2022.png/330px-Starfield_2022.png" alt="Starfield">
+            <p><b>Starfield</b></p>
+            <a href="starfield.html">Бастау</a>
+            <p>Ғарышта жаңа планеталарды зерттеу, кеме құру және миссиялар орындау.</p>
+        </div>
+        <div class="card" data-game="cyberpunk2077">
+            <img src="https://upload.wikimedia.org/wikipedia/en/9/9f/Cyberpunk_2077_box_art.jpg" alt="Cyberpunk 2077">
+            <p><b>Cyberpunk 2077</b></p>
+            <a href="cyberpunk2077.html">Бастау</a>
+            <p>Футуристік қалада хакерлік, миссиялар және ашық әлем приключениесі.</p>
+        </div>
+
+        <div class="card" data-game="witcher3">
+           <img src="https://upload.wikimedia.org/wikipedia/en/0/0c/Witcher_3_cover_art.jpg" alt="The Witcher 3">
+           <p><b>The Witcher 3</b></p>
+           <a href="witcher3.html">Бастау</a>
+           <p>Монстрлармен күрес, сиқыр және үлкен ашық RPG әлем.</p>
+        </div>
+
+        <div class="card" data-game="godofwar">
+           <img src="https://upload.wikimedia.org/wikipedia/ru/thumb/6/6e/God_of_War-_Ragnar%C3%B6k.jpg/330px-God_of_War-_Ragnar%C3%B6k.jpg" alt="God of War">
+           <p><b>God of War</b></p>
+           <a href="godofwar.html">Бастау</a>
+           <p>Кратос пен Атреус мифологиялық әлемде құдайлармен шайқасады.</p>
+        </div>
+
+        <div class="card" data-game="nfsheat">
+            <img src="https://gfn.ru/media/images/art_im_uxAF0nF.2e16d0ba.fill-308x308.format-webp.webpquality-50.webp" alt="NFS Heat">
+            <p><b>Need for Speed Heat</b></p>
+            <a href="nfsheat.html">Бастау</a>
+            <p>Түнгі жарыстар, полициядан қашу және тюнинг көліктер.</p>
+        </div>  
+
+               
+ </div>
+</section>
+
+<footer>
+    <p>© 2026 GameSite</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

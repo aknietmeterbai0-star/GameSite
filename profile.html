@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Профиль - GameSite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>GameSite</h1>
+    <nav>
+        <a href="index.html">Басты</a>
+        <a href="games.html">Ойындар</a>
+        <a href="news.html">Жаңалықтар</a>
+        <a href="contact.html">Байланыс</a>
+        <a href="profile.html" class="active">Профиль</a>
+        <a href="admin.html">Админ</a>
+    </nav>
+</header>
+
+<section>
+    <h2>👤 Менің профилім</h2>
+    
+    <div id="notLoggedIn" class="form-container">
+        <div class="form-card">
+            <p style="margin-bottom: 20px;">Профильді көру үшін жүйеге кіріңіз.</p>
+            <a href="login.html" class="btn-primary" style="display: block; text-align: center; text-decoration: none;">Кіру</a>
+            <a href="register.html" class="btn-secondary" style="display: block; text-align: center; text-decoration: none; margin-top: 10px;">Тіркелу</a>
+        </div>
+    </div>
+    
+    <div id="loggedIn" style="display: none;">
+        <div class="profile-info">
+            <div class="info-card">
+                <h3>📋 Жеке ақпарат</h3>
+                <table class="info-table">
+                    <tr><td><strong>ID:</strong></td><td id="profileId">-</td></tr>
+                    <tr><td><strong>Толық аты-жөні:</strong></td><td id="profileFullname">-</td></tr>
+                    <tr><td><strong>Email:</strong></td><td id="profileEmail">-</td></tr>
+                    <tr><td><strong>Рөлі:</strong></td><td id="profileRole">-</td></tr>
+                    <tr><td><strong>Тіркелген күні:</strong></td><td id="profileDate">-</td></tr>
+                </table>
+                <button onclick="logoutUser()" class="btn-danger" style="margin-top: 20px;">🚪 Шығу</button>
+            </div>
+            
+            <div class="info-card" style="margin-top: 20px;">
+                <h3>🎮 Сақталған ойындар</h3>
+                <div id="savedGamesList"></div>
+                <button onclick="clearSavedGames()" class="btn-secondary" style="margin-top: 15px;">🗑️ Барлығын тазалау</button>
+            </div>
+            
+            <div id="adminQuickLink" style="margin-top: 20px; display: none;">
+                <a href="admin.html" class="btn-primary" style="display: block; text-align: center; text-decoration: none;">🛠️ Админ панеліне өту</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 GameSite</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

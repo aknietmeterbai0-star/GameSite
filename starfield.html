@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<title>Starfield</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>GameSite</h1>
+    <nav>
+        <a href="games.html">Ойындар</a>
+    </nav>
+</header>
+
+<section>
+
+<h2>Starfield</h2>
+<div class="gallery">
+<img src="https://ytools.org/uploads/cdn/2025/07/22/7b621d22c9984ca082aed818364f17b3.jpeg" onclick="openImage(this.src)">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ03IejM2NcocbebfOvfL_ToFagf33rb6zIUw&s" onclick="openImage(this.src)">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCEkMAZQP1xzQIdahXz0tZHdYcaguoRVYG6Q&s" onclick="openImage(this.src)">
+</div>
+
+<div id="modal" onclick="closeImage()">
+<img id="modalImg">
+</div>
+
+<div class="rating">⭐⭐⭐⭐⭐</div>
+
+<button onclick="saveGame('Starfield')">Сақтау</button>
+<p>Ғарышта жаңа планеталарды зерттеу, кеме құру және миссиялар орындау.</p>
+    <p>
+        Жанр: RPG / Sci-Fi / Open World<br>
+        Сюжет: Ғарышта жаңа планеталарды зерттеу, кеме құру, миссияларды орындау.<br>
+        Платформа: PC / Консоль<br>
+        Геймплей ерекшеліктері:<br>
+        - Планеталарды зерттеу<br>
+        - Ғарыш кемесін басқару<br>
+        - Экспедициялар мен миссиялар
+    </p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

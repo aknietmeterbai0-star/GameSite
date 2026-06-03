@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Кіру</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>GameSite</h1>
+    <nav>
+        <a href="index.html">Басты</a>
+        <a href="games.html">Ойындар</a>
+        <a href="news.html">Жаңалықтар</a>
+        <a href="contact.html">Байланыс</a>
+        <a href="profile.html">Профиль</a>
+        <a href="admin.html">Админ</a>
+    </nav>
+</header>
+
+<section>
+    <h2> Кіру</h2>
+    
+    <div class="form-container">
+        <div class="form-card">
+            <input type="email" id="loginEmail" class="form-control" placeholder="Email">
+            <input type="password" id="loginPassword" class="form-control" placeholder="Пароль">
+            
+            <button onclick="loginUser()" class="btn-primary">Кіру</button>
+            
+            <p style="margin-top: 20px;">
+                Аккаунтыңыз жоқ па? <a href="register.html" style="color: #3b82f6;">Тіркелу</a>
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 GameSite</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

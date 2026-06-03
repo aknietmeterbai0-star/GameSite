@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Cyberpunk 2077</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>GameSite</h1>
+        <nav>
+            <a href="games.html">Ойындар</a>
+        </nav>
+    </header>
+
+    <section>
+        <h2>Cyberpunk 2077</h2>
+
+        <div class="gallery">
+            <img src="https://images.pushsquare.com/3be6d34b200d7/cyberpunk-2077-ps5-pro-update.900x.jpg" onclick="openImage(this.src)" alt="Cyberpunk 2077">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXbhNGlOMAsCe1glps2WRj8JOgT1432gPKEA&s" onclick="openImage(this.src)" alt="Cyberpunk 2077">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKhrr-qDUwoJ8PgZgBoRiXtJA-bXq-b2KGBA&s" onclick="openImage(this.src)" alt="Cyberpunk 2077">
+        </div>
+
+        <div id="modal" onclick="closeImage()">
+            <img id="modalImg">
+        </div>
+
+        <div class="rating">⭐⭐⭐⭐⭐</div>
+
+        <button onclick="saveGame('Cyberpunk 2077')"> Сақтау</button>
+
+        <p>Футуристік қалада хакерлік, миссиялар және ашық әлем приключениесі.</p>
+        
+        <p>
+            <strong>Жанр:</strong> RPG / Экшн / Open World / Киберпанк<br>
+            <strong>Сюжет:</strong> 2077 жыл. Найт-Сити қаласында V есімді жалдамалы жауынгер өлмейтін болу құпиясын іздейді. Джонни Сильверхенд атты рокер-террористтің санасы V-ның миына енгізілген.<br>
+            <strong>Платформа:</strong> PC, PS5, Xbox Series X/S<br>
+            <strong>Геймплей ерекшеліктері:</strong><br>
+            - Ашық әлемде еркін жүру<br>
+            - Кибер импланттар орнату<br>
+            - Хакерлік шабуылдар<br>
+            - Диалогтар мен шешімдер оқиғаға әсер етеді<br>
+            <strong>Графика:</strong> Ray Tracing, неон жарықтары, футуристік архитектура
+        </p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
